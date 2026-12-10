@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Journal | VÉLORA — Editorial Magazine</title>
+  <meta name="description" content="The VÉLORA Fashion Journal: essays on 2026 handbag trends, effortless styling, seasonal leather collections, and lifestyle inspiration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="site-header" class="site-header site-header--transparent">
+    <div class="nav-inner">
+      <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Open navigation menu">
+        <span class="hamburger-lines"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary Left">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="trending.html" class="nav-link">Trending</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="VÉLORA Home">VÉLORA</a>
+
+      <div class="nav-actions">
+        <nav class="nav-right-links" aria-label="Primary Right">
+          <a href="about.html" class="nav-link">Our Story</a>
+          <a href="journal.html" class="nav-link is-active">Journal</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-search aria-label="Search VÉLORA">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-bag aria-label="Open Shopping Bag">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-badge" data-bag-count data-count="0"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__top">
+      <span class="brand-logo" style="font-size:1.5rem;padding-left:0;">VÉLORA</span>
+      <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__links" aria-label="Mobile Menu">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="trending.html">Trending</a>
+      <a href="about.html">Our Story</a>
+      <a href="journal.html" class="is-active">Journal</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <span class="eyebrow">Carry Your Identity.</span>
+      <span>Client Concierge · concierge@velora-maison.com</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page-Specific Editorial Hero Banner -->
+    <section class="page-hero page-hero--editorial">
+      <img class="page-hero__bg" src="assets/images/editorial-arches.jpg" alt="VÉLORA Fashion Journal editorial photography">
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <div class="page-hero__inner" data-reveal>
+          <span class="eyebrow">The Editorial Issue · Vol. IV</span>
+          <h1 class="page-hero__title">The VÉLORA Journal</h1>
+          <p class="page-hero__lead">Perspectives on contemporary handbag architecture, seasonal leather palettes, effortless wardrobe styling, and artful living.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Cover Essay + Filterable Magazine Grid -->
+    <section class="section" aria-label="Editorial Articles">
+      <div class="container">
+        <!-- Cover Story -->
+        <a href="journal-trends-2026.html" class="journal-featured" data-reveal>
+          <div class="journal-featured__media">
+            <img class="journal-featured__img" src="assets/images/hero-campaign.jpg" alt="The Handbag Trends Defining 2026 cover story" loading="lazy">
+          </div>
+          <div class="journal-featured__body">
+            <span class="eyebrow">Cover Story · Handbag Trends</span>
+            <h2 class="journal-featured__title">The Handbag Trends Defining 2026</h2>
+            <p class="section-subtitle">From architectural winged totes to tactile espresso calfskin, explore the quiet silhouettes shaping luxury wardrobes this year.</p>
+            <span class="text-link">Read Cover Story</span>
+          </div>
+        </a>
+
+        <!-- Category Filters -->
+        <div class="filter-toolbar" data-reveal>
+          <div id="journal-filter-tabs" class="filter-tabs" role="tablist" aria-label="Filter Journal Articles">
+            <button type="button" class="filter-tab is-active" data-category="All">All Stories</button>
+            <button type="button" class="filter-tab" data-category="Handbag Trends">Handbag Trends</button>
+            <button type="button" class="filter-tab" data-category="Fashion Styling">Fashion Styling</button>
+            <button type="button" class="filter-tab" data-category="Seasonal Collections">Seasonal Collections</button>
+            <button type="button" class="filter-tab" data-category="Luxury Accessories">Luxury Accessories</button>
+            <button type="button" class="filter-tab" data-category="Lifestyle Inspiration">Lifestyle Inspiration</button>
+          </div>
+        </div>
+
+        <div id="journal-articles-grid" class="journal-grid">
+          <a href="journal-trends-2026.html" class="journal-card" data-category="Handbag Trends" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/hero-campaign.jpg" alt="The Handbag Trends Defining 2026" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Handbag Trends</span>
+              <span>·</span>
+              <span>5 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">The Handbag Trends Defining 2026</h3>
+            <p class="journal-card__excerpt">From architectural winged totes to tactile espresso calfskin, explore the quiet silhouettes shaping luxury wardrobes this year.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+
+          <a href="journal-style-everyday.html" class="journal-card" data-category="Fashion Styling" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/editorial-arches.jpg" alt="How to Style Your Everyday Handbag" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Fashion Styling</span>
+              <span>·</span>
+              <span>4 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">How to Style Your Everyday Handbag</h3>
+            <p class="journal-card__excerpt">Balancing proportion, texture, and tonal layering when pairing structured leather bags with relaxed tailoring.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+
+          <a href="journal-perfect-occasion.html" class="journal-card" data-category="Lifestyle Inspiration" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/campaign-identity.jpg" alt="Choosing the Perfect Bag for Every Occasion" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Lifestyle Inspiration</span>
+              <span>·</span>
+              <span>6 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">Choosing the Perfect Bag for Every Occasion</h3>
+            <p class="journal-card__excerpt">A thoughtful framework for building a three-piece handbag wardrobe spanning morning ateliers, transit, and evening invitations.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+
+          <a href="journal-seasonal-palette.html" class="journal-card" data-category="Seasonal Collections" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/editorial-trio-plinth.jpg" alt="Warm Ivory to Espresso: The 2026 Colour Story" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Seasonal Collections</span>
+              <span>·</span>
+              <span>4 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">Warm Ivory to Espresso: The 2026 Colour Story</h3>
+            <p class="journal-card__excerpt">Inside the VÉLORA tannery archive: how travertine limestone, roasted cacao, and brushed brass shaped our signature tones.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+
+          <a href="journal-hardware-craft.html" class="journal-card" data-category="Luxury Accessories" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/cat-tote.jpg" alt="The Quiet Weight of Custom Brushed Brass" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Luxury Accessories</span>
+              <span>·</span>
+              <span>5 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">The Quiet Weight of Custom Brushed Brass</h3>
+            <p class="journal-card__excerpt">Why hardware is the jewelry of leathercraft—and how a half-millimeter bevel changes the tactile ritual of opening a bag.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+
+          <a href="journal-dawn-to-dusk.html" class="journal-card" data-category="Lifestyle Inspiration" data-reveal>
+            <div class="journal-card__media">
+              <img class="journal-card__img" src="assets/images/editorial-colonnade.jpg" alt="Carrying Identity Across Borders" loading="lazy">
+            </div>
+            <div class="journal-card__meta">
+              <span>Lifestyle Inspiration</span>
+              <span>·</span>
+              <span>5 Min Read</span>
+            </div>
+            <h3 class="journal-card__title">Carrying Identity Across Borders</h3>
+            <p class="journal-card__excerpt">Notes from Milan, Paris, and Mumbai on the objects we carry—and why the right bag becomes a quiet companion.</p>
+            <span class="text-link">Read Article</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Band -->
+    <section class="newsletter-band" aria-labelledby="journal-newsletter-heading">
+      <div class="container">
+        <div class="newsletter-box" data-reveal>
+          <span class="eyebrow">Editorial Letters</span>
+          <h2 id="journal-newsletter-heading" class="section-title">Stay Ahead of the Trend.</h2>
+          <p class="section-subtitle">Subscribe for seasonal essays, atelier dispatches, and private collection previews.</p>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <label for="journal-newsletter-email" class="sr-only">Email address</label>
+            <input id="journal-newsletter-email" type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="form-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Common Footer -->
+  <div id="common-footer"></div>
+
+  <script src="js/footer.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story | VÉLORA — The Art of Carrying</title>
+  <meta name="description" content="Discover the VÉLORA philosophy, architectural design inspiration, and artisanal European leather craftsmanship.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="site-header" class="site-header site-header--transparent">
+    <div class="nav-inner">
+      <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Open navigation menu">
+        <span class="hamburger-lines"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary Left">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="trending.html" class="nav-link">Trending</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="VÉLORA Home">VÉLORA</a>
+
+      <div class="nav-actions">
+        <nav class="nav-right-links" aria-label="Primary Right">
+          <a href="about.html" class="nav-link is-active">Our Story</a>
+          <a href="journal.html" class="nav-link">Journal</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-search aria-label="Search VÉLORA">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-bag aria-label="Open Shopping Bag">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-badge" data-bag-count data-count="0"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__top">
+      <span class="brand-logo" style="font-size:1.5rem;padding-left:0;">VÉLORA</span>
+      <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__links" aria-label="Mobile Menu">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="trending.html">Trending</a>
+      <a href="about.html" class="is-active">Our Story</a>
+      <a href="journal.html">Journal</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <span class="eyebrow">Carry Your Identity.</span>
+      <span>Client Concierge · concierge@velora-maison.com</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page-Specific Editorial Hero Banner -->
+    <section class="page-hero page-hero--editorial">
+      <img class="page-hero__bg" src="assets/images/editorial-atelier-seat.jpg" alt="VÉLORA Brand Story editorial portrait with structured cognac leather handbag">
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <div class="page-hero__inner" data-reveal>
+          <span class="eyebrow">The Maison Heritage</span>
+          <h1 class="page-hero__title">VÉLORA — The Art of Carrying</h1>
+          <p class="page-hero__lead">Founded on the conviction that a handbag should reflect presence rather than noise, VÉLORA crafts architectural leather companions meant to be carried for a lifetime.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Introduction & Philosophy -->
+    <section class="section" aria-labelledby="philosophy-heading">
+      <div class="container">
+        <div class="split-feature" data-reveal>
+          <div class="split-feature__media">
+            <img class="split-feature__img" src="assets/images/editorial-arches.jpg" alt="Lifestyle photograph of woman carrying taupe crescent shoulder bag beside limestone arches" loading="lazy">
+          </div>
+          <div class="split-feature__body">
+            <span class="eyebrow">Brand Philosophy</span>
+            <h2 id="philosophy-heading" class="section-title">Designed for Quiet Distinction</h2>
+            <p class="section-subtitle">In a world saturated by loud logos and fleeting micro-trends, VÉLORA champions serenity. Every clasp, gusset, and handle curve is refined until only the essential remains.</p>
+            <p class="section-subtitle">We believe luxury is felt in the first touch of supple calfskin, the balanced weight of a solid brass turn-lock, and the confidence with which a silhouette frames your posture.</p>
+            <div>
+              <a href="collections.html" class="text-link">Explore Our Creations</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Band -->
+    <section class="quote-band" aria-label="Maison Manifesto">
+      <div class="container" data-reveal>
+        <blockquote class="quote-band__text">
+          “A handbag is the architecture you carry with you—intimate, enduring, and quietly expressive of who you are.”
+        </blockquote>
+        <cite class="quote-band__attr">VÉLORA Creative Direction · Milan &amp; Mumbai</cite>
+      </div>
+    </section>
+
+    <!-- Design Inspiration Split -->
+    <section class="section" aria-labelledby="inspiration-story-heading">
+      <div class="container">
+        <div class="split-feature split-feature--reverse" data-reveal>
+          <div class="split-feature__media split-feature__media--wide">
+            <img class="split-feature__img" src="assets/images/hero-campaign.jpg" alt="Classical travertine colonnades inspiring VÉLORA handbag geometry" loading="lazy">
+          </div>
+          <div class="split-feature__body">
+            <span class="eyebrow">Design Inspiration</span>
+            <h2 id="inspiration-story-heading" class="section-title">Colonnades, Limestone &amp; Morning Light</h2>
+            <p class="section-subtitle">Our design vocabulary draws from classical stone arches, sculpted drapery, and the warm tonal gradient between travertine ivory and deep roasted walnut.</p>
+            <p class="section-subtitle">Each VÉLORA bag translates spatial rhythm into leather: crisp trapezoidal walls, gently curved crescent handles, and clean bevelled edges that catch daylight with quiet grace.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section class="section section--ivory-soft" aria-labelledby="craftsmanship-heading">
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Atelier Standards</span>
+          <h2 id="craftsmanship-heading" class="section-title">Craftsmanship Without Compromise</h2>
+          <p class="section-subtitle">From heritage tanneries to small-batch finishing benches, three disciplines define every piece carrying the VÉLORA mark.</p>
+        </header>
+
+        <div class="craft-grid">
+          <article class="craft-card" data-reveal data-reveal-delay="1">
+            <span class="eyebrow">01 · Materiality</span>
+            <h3 class="craft-card__title">Full-Grain Calfskin</h3>
+            <p class="section-subtitle">We select exclusively traceable, vegetable- and drum-dyed European calfskin hides prized for their silky natural grain and enduring resilience.</p>
+          </article>
+
+          <article class="craft-card" data-reveal data-reveal-delay="2">
+            <span class="eyebrow">02 · Precision</span>
+            <h3 class="craft-card__title">Hand-Painted Edges</h3>
+            <p class="section-subtitle">Every panel seam is skived to exact tolerances, saddle-stitched with waxed linen cord, and sealed with five hand-sanded coats of matte edge resin.</p>
+          </article>
+
+          <article class="craft-card" data-reveal data-reveal-delay="3">
+            <span class="eyebrow">03 · Hardware</span>
+            <h3 class="craft-card__title">Brushed Brass Locks</h3>
+            <p class="section-subtitle">Our signature clasps are custom-milled in solid brass and finished in satin Muted Gold, engineered for a crisp, effortless acoustic closure.</p>
+          </article>
+        </div>
+
+        <div class="split-feature" style="margin-top:clamp(3.5rem,6vw,5.5rem);" data-reveal>
+          <div class="split-feature__media split-feature__media--wide">
+            <img class="split-feature__img" src="assets/images/cat-tote.jpg" alt="Finished Aurelia espresso leather tote on travertine marble" loading="lazy">
+          </div>
+          <div class="split-feature__body">
+            <span class="eyebrow">Heirloom Longevity</span>
+            <h2 class="section-title">Built to Age Alongside You</h2>
+            <p class="section-subtitle">Every VÉLORA handbag arrives with a breathable organic cotton dust bag and lifelong atelier conditioning care—ensuring each piece deepens in character year after year.</p>
+            <div>
+              <a href="contact.html" class="btn btn-primary">Visit Our Atelier</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Common Footer -->
+  <div id="common-footer"></div>
+
+  <script src="js/footer.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

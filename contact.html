@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Boutiques | VÉLORA — Luxury Handbags</title>
+  <meta name="description" content="Connect with the VÉLORA Client Concierge, book a private atelier appointment, or explore our flagship boutiques.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="site-header" class="site-header site-header--transparent">
+    <div class="nav-inner">
+      <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Open navigation menu">
+        <span class="hamburger-lines"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary Left">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="trending.html" class="nav-link">Trending</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="VÉLORA Home">VÉLORA</a>
+
+      <div class="nav-actions">
+        <nav class="nav-right-links" aria-label="Primary Right">
+          <a href="about.html" class="nav-link">Our Story</a>
+          <a href="journal.html" class="nav-link">Journal</a>
+          <a href="contact.html" class="nav-link is-active">Contact</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-search aria-label="Search VÉLORA">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-bag aria-label="Open Shopping Bag">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-badge" data-bag-count data-count="0"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__top">
+      <span class="brand-logo" style="font-size:1.5rem;padding-left:0;">VÉLORA</span>
+      <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__links" aria-label="Mobile Menu">
+      <a href="index.html">Home</a>
+      <a href="collections.html">Collections</a>
+      <a href="trending.html">Trending</a>
+      <a href="about.html">Our Story</a>
+      <a href="journal.html">Journal</a>
+      <a href="contact.html" class="is-active">Contact</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <span class="eyebrow">Carry Your Identity.</span>
+      <span>Client Concierge · concierge@velora-maison.com</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page-Specific Editorial Hero Banner -->
+    <section class="page-hero page-hero--editorial">
+      <img class="page-hero__bg" src="assets/images/campaign-identity.jpg" alt="VÉLORA Client Concierge and Private Atelier Salons">
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <div class="page-hero__inner" data-reveal>
+          <span class="eyebrow">Client Concierge</span>
+          <h1 class="page-hero__title">Connect with the Maison</h1>
+          <p class="page-hero__lead">Whether arranging a private boutique styling, bespoke monogramming, or press inquiry, our Client Advisors are at your service.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info & Inquiry Form -->
+    <section class="section" aria-label="Contact Concierge">
+      <div class="container">
+        <div class="contact-layout">
+          <div data-reveal>
+            <span class="eyebrow">Direct Correspondence</span>
+            <h2 class="section-title" style="margin-top:0.65rem;">Personal Advisory</h2>
+            <p class="section-subtitle" style="margin-top:0.85rem;">Our client services desk responds to all private styling requests, leather care inquiries, and bespoke commissions within one business day.</p>
+
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <span class="contact-info-item__label">Client Concierge Email</span>
+                <a href="mailto:concierge@velora-maison.com" class="contact-info-item__val">concierge@velora-maison.com</a>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-info-item__label">Private Client Line</span>
+                <a href="tel:+912248907120" class="contact-info-item__val">+91 22 4890 7120</a>
+              </div>
+              <div class="contact-info-item">
+                <span class="contact-info-item__label">Press &amp; Editorial Loans</span>
+                <span class="contact-info-item__val">press@velora-maison.com</span>
+              </div>
+              <div class="contact-info-item" style="border-bottom:none;">
+                <span class="contact-info-item__label">Follow VÉLORA</span>
+                <div style="display:flex;gap:1.5rem;margin-top:0.5rem;">
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-link">Instagram</a>
+                  <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="text-link">Pinterest</a>
+                  <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="text-link">YouTube</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card" data-reveal>
+            <span class="eyebrow">Private Inquiry</span>
+            <h2 class="serif-heading" style="font-size:2rem;margin-top:0.5rem;margin-bottom:1.5rem;">Send a Message</h2>
+
+            <form id="velora-contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Full Name</label>
+                  <input id="contact-name" type="text" placeholder="Ananya Deshmukh" required>
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Email Address</label>
+                  <input id="contact-email" type="email" placeholder="ananya@example.com" required>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="contact-subject">Subject</label>
+                  <select id="contact-subject">
+                    <option value="Private Styling Appointment">Private Styling Appointment</option>
+                    <option value="Handbag Availability &amp; Concierge">Handbag Availability &amp; Concierge</option>
+                    <option value="Bespoke Monogramming">Bespoke Monogramming</option>
+                    <option value="Press &amp; Editorial Inquiry">Press &amp; Editorial Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" rows="5" placeholder="Share the silhouette, boutique location, or date you have in mind..." required></textarea>
+                </div>
+              </div>
+              <div style="margin-top:1.5rem;">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+              </div>
+              <p id="contact-form-feedback" class="form-feedback" aria-live="polite" style="margin-top:0.85rem;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Locations -->
+    <section class="section section--ivory-soft" aria-labelledby="boutiques-heading">
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Global Presence</span>
+          <h2 id="boutiques-heading" class="section-title">Flagship Ateliers &amp; Salons</h2>
+          <p class="section-subtitle">Experience VÉLORA leathercraft in person inside our intimate architectural salons.</p>
+        </header>
+
+        <div class="boutique-grid">
+          <div class="boutique-card" data-reveal data-reveal-delay="1">
+            <span class="eyebrow">India Flagship</span>
+            <h3 class="boutique-card__city">Mumbai · Kala Ghoda</h3>
+            <p class="boutique-card__addr">14 Rope Walk Lane, Heritage Precinct, Kala Ghoda, Fort, Mumbai 400001</p>
+            <p class="boutique-card__hours">Mon – Sat · 10:30 AM – 8:00 PM IST</p>
+          </div>
+
+          <div class="boutique-card" data-reveal data-reveal-delay="2">
+            <span class="eyebrow">Design Studio</span>
+            <h3 class="boutique-card__city">Milan · Brera</h3>
+            <p class="boutique-card__addr">Via Solferino 18, Quartiere Brera, 20121 Milano MI, Italy</p>
+            <p class="boutique-card__hours">Tue – Sat · 10:00 AM – 7:30 PM CET</p>
+          </div>
+
+          <div class="boutique-card" data-reveal data-reveal-delay="3">
+            <span class="eyebrow">Private Salon</span>
+            <h3 class="boutique-card__city">Paris · Saint-Honoré</h3>
+            <p class="boutique-card__addr">26 Rue Saint-Roch, 1er Arrondissement, 75001 Paris, France</p>
+            <p class="boutique-card__hours">By Appointment · Mon – Sat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Common Footer -->
+  <div id="common-footer"></div>
+
+  <script src="js/footer.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections | VÉLORA — Luxury Handbags</title>
+  <meta name="description" content="Explore the complete VÉLORA handbag gallery: Tote Bags, Shoulder Bags, Crossbody Bags, Mini Bags, and Evening Statements.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Transparent-to-Solid Sticky Navbar -->
+  <header id="site-header" class="site-header site-header--transparent">
+    <div class="nav-inner">
+      <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Open navigation menu">
+        <span class="hamburger-lines"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary Left">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link is-active">Collections</a>
+        <a href="trending.html" class="nav-link">Trending</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="VÉLORA Home">VÉLORA</a>
+
+      <div class="nav-actions">
+        <nav class="nav-right-links" aria-label="Primary Right">
+          <a href="about.html" class="nav-link">Our Story</a>
+          <a href="journal.html" class="nav-link">Journal</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <button type="button" class="icon-btn" data-open-search aria-label="Search VÉLORA">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-bag aria-label="Open Shopping Bag">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-badge" data-bag-count data-count="0"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__top">
+      <span class="brand-logo" style="font-size:1.5rem;padding-left:0;">VÉLORA</span>
+      <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__links" aria-label="Mobile Menu">
+      <a href="index.html">Home</a>
+      <a href="collections.html" class="is-active">Collections</a>
+      <a href="trending.html">Trending</a>
+      <a href="about.html">Our Story</a>
+      <a href="journal.html">Journal</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <span class="eyebrow">Carry Your Identity.</span>
+      <span>Client Concierge · concierge@velora-maison.com</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page-Specific Editorial Hero Banner -->
+    <section class="page-hero page-hero--editorial">
+      <img class="page-hero__bg" src="assets/images/editorial-trio-plinth.jpg" alt="VÉLORA structured leather handbags arranged on sculpted plinths">
+      <div class="page-hero__scrim"></div>
+      <div class="container">
+        <div class="page-hero__inner" data-reveal>
+          <span class="eyebrow">The Leather Gallery</span>
+          <h1 class="page-hero__title">Curated Handbag Collections</h1>
+          <p class="page-hero__lead">Every VÉLORA creation is sculpted in small atelier runs from full-grain European calfskin and finished with custom brushed gold hardware.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Collection Gallery -->
+    <section class="section" aria-label="Handbag Gallery">
+      <div class="container">
+        <div class="filter-toolbar" data-reveal>
+          <div id="collection-filter-tabs" class="filter-tabs" role="tablist" aria-label="Filter by Handbag Category">
+            <button type="button" class="filter-tab is-active" data-category="All Handbags">All Handbags</button>
+            <button type="button" class="filter-tab" data-category="Tote Bags">Tote Bags</button>
+            <button type="button" class="filter-tab" data-category="Shoulder Bags">Shoulder Bags</button>
+            <button type="button" class="filter-tab" data-category="Crossbody Bags">Crossbody Bags</button>
+            <button type="button" class="filter-tab" data-category="Mini Bags">Mini Bags</button>
+            <button type="button" class="filter-tab" data-category="Evening Bags">Evening Bags</button>
+          </div>
+
+          <div class="filter-controls">
+            <span id="collection-count">12 Creations</span>
+            <label for="collection-sort" class="sr-only">Sort handbags</label>
+            <select id="collection-sort" class="select-luxury">
+              <option value="featured">Sort: Curated</option>
+              <option value="newest">Sort: New Arrivals</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="collections-grid" class="product-grid">
+        <article class="product-card" data-category="Tote Bags" data-collection="Everyday Elegance" data-price="54500" data-new="true" data-order="0" data-reveal>
+          <div class="product-card__media" data-qv-id="aurelia-tote">
+            <img class="product-card__img" src="assets/images/prod-aurelia-tote.jpg" alt="The Aurelia Winged Tote in Espresso Brown grained calfskin" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="aurelia-tote">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="aurelia-tote">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Tote Bags</span>
+              <span class="product-card__price">₹54,500</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="aurelia-tote">The Aurelia Winged Tote</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#35251F;" title="Espresso Brown"></span>
+            <span class="swatch-dot" style="background-color:#8F5B3A;" title="Cognac Tan"></span>
+            <span class="swatch-dot" style="background-color:#171513;" title="Obsidian Black"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Shoulder Bags" data-collection="Everyday Elegance" data-price="42000" data-new="true" data-order="1" data-reveal>
+          <div class="product-card__media" data-qv-id="celeste-shoulder">
+            <img class="product-card__img" src="assets/images/prod-celeste-shoulder.jpg" alt="The Céleste Crescent Shoulder Bag in Warm Champagne Beige leather" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="celeste-shoulder">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="celeste-shoulder">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Shoulder Bags</span>
+              <span class="product-card__price">₹42,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="celeste-shoulder">The Céleste Crescent Bag</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#D7C5AD;" title="Champagne Beige"></span>
+            <span class="swatch-dot" style="background-color:#35251F;" title="Espresso Brown"></span>
+            <span class="swatch-dot" style="background-color:#F3EFE6;" title="Warm Ivory"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Shoulder Bags" data-collection="Modern Classics" data-price="58000" data-new="true" data-order="2" data-reveal>
+          <div class="product-card__media" data-qv-id="solene-tophandle">
+            <img class="product-card__img" src="assets/images/prod-solene-tophandle.jpg" alt="The Solène Atelier Structured Bag in Warm Ivory leather with gold turn-lock" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="solene-tophandle">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="solene-tophandle">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Shoulder Bags</span>
+              <span class="product-card__price">₹58,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="solene-tophandle">The Solène Atelier Bag</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#F3EFE6;" title="Warm Ivory"></span>
+            <span class="swatch-dot" style="background-color:#B8A898;" title="Soft Taupe"></span>
+            <span class="swatch-dot" style="background-color:#171513;" title="Obsidian Black"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Crossbody Bags" data-collection="Modern Classics" data-price="38500" data-new="true" data-order="3" data-reveal>
+          <div class="product-card__media" data-qv-id="marais-crossbody">
+            <img class="product-card__img" src="assets/images/prod-marais-crossbody.jpg" alt="The Marais Saddle Crossbody in Cognac Tan leather with gold bar" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="marais-crossbody">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="marais-crossbody">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Crossbody Bags</span>
+              <span class="product-card__price">₹38,500</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="marais-crossbody">The Marais Saddle Crossbody</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#9A6340;" title="Cognac Tan"></span>
+            <span class="swatch-dot" style="background-color:#35251F;" title="Espresso Brown"></span>
+            <span class="swatch-dot" style="background-color:#E9DDCA;" title="Champagne"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Mini Bags" data-collection="Modern Classics" data-price="32500" data-new="true" data-order="4" data-reveal>
+          <div class="product-card__media" data-qv-id="lyra-mini">
+            <img class="product-card__img" src="assets/images/prod-lyra-mini.jpg" alt="The Lyra Mini Top-Handle Bag in Cashmere Taupe pebbled leather" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="lyra-mini">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="lyra-mini">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Mini Bags</span>
+              <span class="product-card__price">₹32,500</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="lyra-mini">The Lyra Mini Top-Handle</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#C2B1A0;" title="Cashmere Taupe"></span>
+            <span class="swatch-dot" style="background-color:#D8B7B4;" title="Blush Quartz"></span>
+            <span class="swatch-dot" style="background-color:#F3EFE6;" title="Warm Ivory"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Evening Bags" data-collection="Evening Statements" data-price="46000" data-new="true" data-order="5" data-reveal>
+          <div class="product-card__media" data-qv-id="nocturne-evening">
+            <img class="product-card__img" src="assets/images/prod-nocturne-evening.jpg" alt="The Nocturne Frame Clutch in Obsidian Black box calfskin" loading="lazy">
+          <span class="product-card__badge">New Arrival</span>
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="nocturne-evening">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="nocturne-evening">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Evening Bags</span>
+              <span class="product-card__price">₹46,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="nocturne-evening">The Nocturne Frame Clutch</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#171513;" title="Obsidian Black"></span>
+            <span class="swatch-dot" style="background-color:#35251F;" title="Espresso Brown"></span>
+            <span class="swatch-dot" style="background-color:#B49A72;" title="Champagne Gold"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Tote Bags" data-collection="Everyday Elegance" data-price="49500" data-new="false" data-order="6" data-reveal>
+          <div class="product-card__media" data-qv-id="valmont-tote">
+            <img class="product-card__img" src="assets/images/prod-valmont-tote.jpg" alt="The Valmont Vertical Tote in Camel Sand grain leather" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="valmont-tote">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="valmont-tote">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Tote Bags</span>
+              <span class="product-card__price">₹49,500</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="valmont-tote">The Valmont Vertical Tote</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#C6AA88;" title="Camel Sand"></span>
+            <span class="swatch-dot" style="background-color:#35251F;" title="Espresso Brown"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Shoulder Bags" data-collection="Modern Classics" data-price="62000" data-new="false" data-order="7" data-reveal>
+          <div class="product-card__media" data-qv-id="claire-ivory">
+            <img class="product-card__img" src="assets/images/prod-claire-ivory.jpg" alt="The Claire Heritage Satchel in Cream Ivory leather" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="claire-ivory">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="claire-ivory">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Shoulder Bags</span>
+              <span class="product-card__price">₹62,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="claire-ivory">The Claire Heritage Satchel</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#F3EFE6;" title="Warm Ivory"></span>
+            <span class="swatch-dot" style="background-color:#D7C5AD;" title="Soft Beige"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Shoulder Bags" data-collection="Everyday Elegance" data-price="44500" data-new="false" data-order="8" data-reveal>
+          <div class="product-card__media" data-qv-id="verona-shoulder">
+            <img class="product-card__img" src="assets/images/cat-shoulder.jpg" alt="Model wearing The Verona Arch Shoulder Bag in warm taupe" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="verona-shoulder">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="verona-shoulder">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Shoulder Bags</span>
+              <span class="product-card__price">₹44,500</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="verona-shoulder">The Verona Arch Shoulder</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#9D8C7D;" title="Warm Taupe"></span>
+            <span class="swatch-dot" style="background-color:#35251F;" title="Espresso Brown"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Crossbody Bags" data-collection="Everyday Elegance" data-price="39800" data-new="false" data-order="9" data-reveal>
+          <div class="product-card__media" data-qv-id="palais-crossbody">
+            <img class="product-card__img" src="assets/images/cat-crossbody.jpg" alt="The Palais Promenade Crossbody Bag in Cognac leather" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="palais-crossbody">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="palais-crossbody">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Crossbody Bags</span>
+              <span class="product-card__price">₹39,800</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="palais-crossbody">The Palais Promenade Bag</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#8F5B3A;" title="Cognac"></span>
+            <span class="swatch-dot" style="background-color:#171513;" title="Obsidian Black"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Mini Bags" data-collection="Evening Statements" data-price="34000" data-new="false" data-order="10" data-reveal>
+          <div class="product-card__media" data-qv-id="lumiere-mini">
+            <img class="product-card__img" src="assets/images/cat-mini.jpg" alt="The Lumière Petite Mini Bag in Champagne Ivory leather" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="lumiere-mini">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="lumiere-mini">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Mini Bags</span>
+              <span class="product-card__price">₹34,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="lumiere-mini">The Lumière Petite Plinth</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#EFE9DD;" title="Champagne Ivory"></span>
+            <span class="swatch-dot" style="background-color:#B49A72;" title="Muted Gold"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Evening Bags" data-collection="Evening Statements" data-price="52000" data-new="false" data-order="11" data-reveal>
+          <div class="product-card__media" data-qv-id="soiree-evening">
+            <img class="product-card__img" src="assets/images/editorial-trio-plinth.jpg" alt="The Soirée Structured Evening Bags on cylindrical plinths" loading="lazy">
+            <div class="product-card__quickbar">
+              <button type="button" class="product-card__quickbtn" data-qv-id="soiree-evening">Quick View</button>
+              <button type="button" class="product-card__quickbtn" data-add-bag="soiree-evening">Add to Bag</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__top">
+              <span class="product-card__cat">Evening Bags</span>
+              <span class="product-card__price">₹52,000</span>
+            </div>
+            <h3 class="product-card__name" data-qv-id="soiree-evening">The Soirée Trio Edition</h3>
+            <div class="product-card__swatches">
+              <span class="swatch-dot is-selected" style="background-color:#D8B7B4;" title="Blush Quartz"></span>
+            <span class="swatch-dot" style="background-color:#F3EFE6;" title="Warm Ivory"></span>
+            <span class="swatch-dot" style="background-color:#B7AEA2;" title="Stone Taupe"></span>
+            </div>
+          </div>
+        </article>
+        </div>
+        <p id="collection-empty" style="display:none;color:var(--text-muted);padding-block:2rem;">No pieces found in this selection.</p>
+      </div>
+    </section>
+
+    <!-- Editorial Highlight Band -->
+    <section class="section section--champagne" aria-label="Atelier Services">
+      <div class="container">
+        <div class="split-feature" data-reveal>
+          <div class="split-feature__media split-feature__media--wide">
+            <img class="split-feature__img" src="assets/images/editorial-trio-plinth.jpg" alt="Trio of VÉLORA structured top-handle bags" loading="lazy">
+          </div>
+          <div class="split-feature__body">
+            <span class="eyebrow">Bespoke Monogramming</span>
+            <h2 class="section-title">Made Quietly Yours.</h2>
+            <p class="section-subtitle">Each VÉLORA handbag can be blind-debossed or gold-foiled with up to three initials inside the atelier pocket—crafted to mark personal milestones.</p>
+            <div>
+              <a href="contact.html" class="btn btn-primary">Book Private Styling</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Common Footer -->
+  <div id="common-footer"></div>
+
+  <script src="js/footer.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
