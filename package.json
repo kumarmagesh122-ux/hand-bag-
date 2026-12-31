@@ -1,0 +1,14 @@
+{
+  "name": "velora-handbag-website",
+  "version": "1.0.0",
+  "description": "VÉLORA – The Art of Carrying | Multi-page static luxury handbag website",
+  "private": true,
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js",
+    "preview": "node serve.js",
+    "whereto": "node serve.js whereto-travel",
+    "build": "node -e \"console.log('Static site ready — no build step required.')\"",
+    "test": "node -e \"console.log('Static checks ready.')\""
+  }
+}

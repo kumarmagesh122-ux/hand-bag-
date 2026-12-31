@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WHERETO — International 3D Luxury Travel Platform</title>
+  <meta name="description" content="Discover extraordinary destinations, explore unforgettable experiences, and plan your next journey with ease on WHERETO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Floating Exquisite Frosted Glassmorphism Header -->
+  <header class="wt-header-wrap">
+    <nav class="wt-navbar" aria-label="Primary Navigation">
+      <!-- Left: WHERETO Branding with Glowing Amber Globe -->
+      <a href="#top" class="wt-brand">
+        <span class="wt-globe-badge" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3.6 9h16.8M3.6 15h16.8"/>
+            <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+          </svg>
+        </span>
+        <span class="wt-brand-word">WHERE<span>TO</span></span>
+      </a>
+
+      <!-- Center: Luxury Navigation Links -->
+      <div class="wt-nav-links">
+        <a href="#top" class="wt-nav-link is-active">Home</a>
+        <a href="#destinations" class="wt-nav-link" data-open-destinations>Destinations</a>
+        <a href="#experiences" class="wt-nav-link" data-open-landmark="kyoto">Experiences</a>
+        <a href="#planner" class="wt-nav-link" data-open-planner>Trip Planner</a>
+        <a href="#guides" class="wt-nav-link" data-open-landmark="paris">Travel Guides</a>
+        <a href="#contact" class="wt-nav-link" data-open-planner>Contact</a>
+      </div>
+
+      <!-- Right: Dark-Smoke Frosted Glass Capsule + Mobile Toggle -->
+      <div style="display:flex;align-items:center;gap:0.65rem;">
+        <button type="button" class="wt-nav-cta" data-open-planner>
+          Plan a Trip <span aria-hidden="true">&rarr;</span>
+        </button>
+        <button type="button" id="wt-mobile-toggle" class="wt-mobile-toggle" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Frosted Menu -->
+  <div id="wt-mobile-menu" class="wt-mobile-menu" aria-label="Mobile Menu">
+    <a href="#top">Home</a>
+    <a href="#destinations" data-open-destinations>Destinations</a>
+    <a href="#experiences" data-open-landmark="kyoto">Experiences</a>
+    <a href="#planner" data-open-planner>Trip Planner</a>
+    <a href="#guides" data-open-landmark="paris">Travel Guides</a>
+    <a href="#contact" data-open-planner>Contact</a>
+  </div>
+
+  <!-- Hero Section: Cinematic Luxury 3D Golden-Hour Experience -->
+  <main id="top" class="wt-hero">
+    <!-- 3D Parallax Render Backdrop -->
+    <div id="wt-scene-stage" class="wt-scene-stage">
+      <img
+        class="wt-scene-img"
+        src="assets/hero-3d-scene.jpg"
+        alt="3D golden-hour coastal travel panorama featuring luxury commercial jetliner, Eiffel Tower, Colosseum, Big Ben, Statue of Liberty, and Japanese Pagoda"
+      >
+    </div>
+
+    <!-- Ethereal Atmosphere & Upper-Right Golden Sun God Rays -->
+    <div class="wt-atmosphere" aria-hidden="true"></div>
+    <div class="wt-sun-flare" aria-hidden="true"></div>
+    <div class="wt-god-rays" aria-hidden="true"></div>
+
+    <!-- Colossal 3D Translucent Frosted Glass "ROAM" Lettering -->
+    <div class="wt-roam-backdrop" aria-hidden="true">ROAM</div>
+    <div class="wt-roam-glow" aria-hidden="true">ROAM</div>
+
+    <!-- Volumetric Golden Sun-Dust Particles -->
+    <canvas id="wt-particles" aria-hidden="true"></canvas>
+
+    <!-- Interactive 3D Floating Glass Landmark Micro-Cards -->
+    <div class="wt-landmark-layer" aria-label="Interactive 3D Landmark Pins">
+      <!-- Eiffel Tower -->
+      <div class="wt-pin-group" style="left:56.5%;top:34%;">
+        <button type="button" class="wt-pin-btn is-active" data-open-landmark="paris">
+          <span class="wt-pin-dot" aria-hidden="true">✦</span>
+          <span class="wt-pin-meta">
+            <span class="wt-pin-live"><span class="wt-live-pulse"></span> Live 3D View</span>
+            <span class="wt-pin-label">Paris, France &middot; &#9733; 4.9</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Roman Colosseum -->
+      <div class="wt-pin-group" style="left:67.2%;top:49%;" data-hide-tablet="true">
+        <button type="button" class="wt-pin-btn" data-open-landmark="rome">
+          <span class="wt-pin-dot" aria-hidden="true">✦</span>
+          <span class="wt-pin-meta">
+            <span class="wt-pin-live"><span class="wt-live-pulse"></span> 3D Pin</span>
+            <span class="wt-pin-label">Rome, Italy &middot; &#9733; 4.8</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Elizabeth Tower (Big Ben) -->
+      <div class="wt-pin-group" style="left:75.8%;top:40%;">
+        <button type="button" class="wt-pin-btn" data-open-landmark="london">
+          <span class="wt-pin-dot" aria-hidden="true">✦</span>
+          <span class="wt-pin-meta">
+            <span class="wt-pin-live"><span class="wt-live-pulse"></span> 3D Pin</span>
+            <span class="wt-pin-label">London, UK &middot; &#9733; 4.9</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Statue of Liberty -->
+      <div class="wt-pin-group" style="left:85%;top:38%;" data-hide-tablet="true">
+        <button type="button" class="wt-pin-btn" data-open-landmark="newyork">
+          <span class="wt-pin-dot" aria-hidden="true">✦</span>
+          <span class="wt-pin-meta">
+            <span class="wt-pin-live"><span class="wt-live-pulse"></span> 3D Pin</span>
+            <span class="wt-pin-label">New York, USA &middot; &#9733; 4.8</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- Japanese Pagoda -->
+      <div class="wt-pin-group" style="left:88.5%;top:58%;">
+        <button type="button" class="wt-pin-btn" data-open-landmark="kyoto">
+          <span class="wt-pin-dot" aria-hidden="true">✦</span>
+          <span class="wt-pin-meta">
+            <span class="wt-pin-live"><span class="wt-live-pulse"></span> Live 3D View</span>
+            <span class="wt-pin-label">Kyoto, Japan &middot; &#9733; 5.0</span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Foreground Left Editorial Content & Glass Command Bar -->
+    <div class="wt-container">
+      <div class="wt-hero-content">
+        <div class="wt-platform-badge">
+          <span class="wt-badge-dot" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3.6 12h16.8"/>
+              <ellipse cx="12" cy="12" rx="4" ry="9"/>
+            </svg>
+          </span>
+          INTERNATIONAL 3D TRAVEL PLATFORM
+        </div>
+
+        <h1 class="wt-hero-title">
+          <span class="wt-title-main">Where to</span>
+          <span class="wt-title-script">next?</span>
+        </h1>
+
+        <p class="wt-hero-subtitle">
+          Discover extraordinary destinations, explore unforgettable experiences, and plan your next journey with ease.
+        </p>
+
+        <div class="wt-hero-actions">
+          <button type="button" class="wt-btn-coral" data-open-destinations>
+            Explore Destinations <span aria-hidden="true">&rarr;</span>
+          </button>
+          <button type="button" class="wt-btn-crystal" data-open-planner>
+            Plan Your Trip
+          </button>
+        </div>
+
+        <div class="wt-search-dock">
+          <form id="wt-search-form" class="wt-search-bar" role="search">
+            <svg class="wt-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="M20 20l-3.5-3.5"/>
+            </svg>
+            <input
+              id="wt-search-input"
+              type="search"
+              placeholder="Search Bali, Switzerland, Kerala, Paris..."
+              aria-label="Search destinations"
+              autocomplete="off"
+            >
+            <button type="submit" class="wt-search-submit">Search</button>
+          </form>
+
+          <div class="wt-popular-tags">
+            <span class="wt-popular-label">Popular:</span>
+            <button type="button" class="wt-tag-chip" data-quick-search="Bali">Bali</button>
+            <button type="button" class="wt-tag-chip" data-quick-search="Switzerland">Switzerland</button>
+            <button type="button" class="wt-tag-chip" data-quick-search="Kerala">Kerala</button>
+            <button type="button" class="wt-tag-chip" data-quick-search="Paris">Paris</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Frosted Glass Interactive Modal -->
+  <div id="wt-backdrop" class="wt-backdrop" aria-hidden="true"></div>
+  <div id="wt-modal" class="wt-modal" role="dialog" aria-modal="true" aria-labelledby="wt-modal-title">
+    <button type="button" id="wt-modal-close" class="wt-modal-close" aria-label="Close modal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <div id="wt-modal-body"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
