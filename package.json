@@ -8,6 +8,8 @@
     "dev": "node serve.js",
     "preview": "node serve.js",
     "whereto": "node serve.js whereto-travel",
+    "vercel:login": "npx --yes vercel login",
+    "deploy": "npx --yes vercel --prod",
     "build": "node -e \"console.log('Static site ready — no build step required.')\"",
     "test": "node -e \"console.log('Static checks ready.')\""
   }
